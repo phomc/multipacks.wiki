@@ -8,17 +8,17 @@ Multipacks Wiki super-duper-useful sidebar
 - [Pack Index](./Pack-Index)
 
 ## Post processing passes
-- [Include](./Post-Processing_Include.md)
+- [Include](./Post-Processing_Include)
 - Files manipulation
-	+ [Copy](./Post-Processing_Copy.md)
-	+ [Move](./Post-Processing_Move.md)
-	+ [Delete](./Post-Processing_Delete.md)
+	+ [Copy](./Post-Processing_Copy)
+	+ [Move](./Post-Processing_Move)
+	+ [Delete](./Post-Processing_Delete)
 - Advanced
-	+ [Font Icons](./Post-Processing_Font-Icons.md)
-	+ [Textures Atlas Template](./Post-Processing_Atlas.md)
-	+ [Overlays](./Post-Processing_Overlay.md)
+	+ [Font Icons](./Post-Processing_Font-Icons)
+	+ [Textures Atlas Template](./Post-Processing_Atlas)
+	+ [Overlays](./Post-Processing_Overlay)
 - Allocations
-	+ [Custom Item Models](./Post-Processing_Custom-Item-Models.md)
+	+ [Custom Item Models](./Post-Processing_Custom-Item-Models)
 
 ## Platforms
 - [Spigot](./Platform_Spigot)
