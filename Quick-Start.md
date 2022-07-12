@@ -43,4 +43,4 @@ Done.
 You should see the path to your generated ``.zip`` file on the terminal output. In this case, it is ``/home/nahkd123/hello-world-v1.0.0.zip``. By default, Multipacks will generate the ``.zip`` file at the current working directory (if you don't touch the ``cd`` command then it is the folder that you opened the terminal).
 
 ## And... that's it!
-Congratulations, you've created a Multipacks pack in 100 seconds (maybe more if you're too busy installing Multipacks CLI). Your next steps is to add more assets to your pack, share it with everyone and maybe trying out the Multipacks dependencies system or [post processing passes](../post/Post Processing.md).
+Congratulations, you've created a Multipacks pack in 100 seconds (maybe more if you're too busy installing Multipacks CLI). Your next steps is to add more assets to your pack, share it with everyone and maybe trying out the Multipacks dependencies system or [post processing passes](./Post-Processing).
