@@ -6,7 +6,7 @@ Thanks for trying out Multipacks! Multipacks is a pack bundler that is capable o
 - Multipacks CLI 220708.1526+
 	+ Multipacks can be downloaded at our [Releases](https://github.com/MangoPlex/Multipacks/releases) page.
 	+ Make sure that you've downloaded Multipacks CLI. Multipacks Spigot requires you to run it with Spigot or its fork and well, we only want to make a simple pack.
-	+ See [Installation Guide](./Installing.md) to see how you can install Multipacks CLI.
+	+ See [Installation Guide](./Installing) to see how you can install Multipacks CLI.
 - Any text editor
 	+ On Windows, Notepad is pretty much enough. Note that you can't use Office Word or Wordpad, simply because they tends to save as rich text format.
 	+ There are a lot of text editors on Linux, so I'm not going to tell you which one to use. Best bet for Linux beginners is to use ``nano``.

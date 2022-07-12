@@ -2,17 +2,17 @@ Welcome to the Multipacks wiki!
 
 # Table of Contents
 ## Getting Started
-- [Quick Start guide](./misc/Quick Start.md)
-- [Installation guide](./misc/Installing.md)
+- [Quick Start guide](./Quick-Start)
+- [Installation guide](./Installing)
 
 ## Understanding Multipacks
-- [Pack Index](./pack/Pack Index.md)
+- [Pack Index](./Pack-Index)
 
 ## Do magic with Multipacks
-- [Pack Post Processing](./post/Post Processing.md)
+- [Pack Post Processing](./Post-Processing.md)
 
 ## Multipacks Engine
 > This section is currently in progress, or the wiki editor simply feel too bored editing this wiki.
 
 ## Multipacks platforms
-- [Multipacks for Spigot](./platforms/Spigot.md)
+- [Multipacks for Spigot](./Platform_Spigot)
