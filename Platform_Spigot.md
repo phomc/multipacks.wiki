@@ -87,3 +87,18 @@ This subcommand rebuild your master pack. Useful for making changes to only mast
 
 ### ``install <path/to/pack>``
 Install the pack to Spigot plugin packs repository.
+
+## Developer's documentations
+The main entry point for all things related to Multipacks for Spigot is ``multipacks.spigot.MultipacksSpigot`` class. There are some static methods, but you must use ``.getInstance()`` to get the plugin instance and get access to more functionalities.
+
+### Registering Multipacks plugins
+You can register your Multipacks plugins by using ``MultipacksPlugin.loadPlugin()``. The behavior is exactly the same as loading your Multipacks plugin with CLI:
+
+```java
+@Override
+public void onLoad() {
+    MultipacksPlugin.loadPlugin(new MyMultipacksPlugin());
+}
+```
+
+Plugins must be loaded inside ``onLoad()`` stage, otherwise the pack will have to be rebuild when the server started.
