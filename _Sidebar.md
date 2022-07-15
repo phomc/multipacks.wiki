@@ -8,6 +8,7 @@ Multipacks Wiki super-duper-useful sidebar
 - [Pack Index](./Pack-Index)
 
 ## Post processing passes
+- [Pack Post Processing](./Post-Processing.md)
 - [Include](./Post-Processing_Include)
 - Files manipulation
 	+ [Copy](./Post-Processing_Copy)
@@ -22,3 +23,6 @@ Multipacks Wiki super-duper-useful sidebar
 
 ## Platforms
 - [Spigot](./Platform_Spigot)
+
+## Miscellaneous
+- [Tips and Tricks](./Tips)

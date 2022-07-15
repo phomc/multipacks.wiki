@@ -16,3 +16,7 @@ Welcome to the Multipacks wiki!
 
 ## Multipacks platforms
 - [Multipacks for Spigot](./Platform_Spigot)
+
+## Miscellaneous
+We don't know where we should put these, so they are called "miscellaneous" for now.
+- [Tips and Tricks](./Tips)
