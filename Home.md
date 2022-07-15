@@ -15,6 +15,7 @@ Welcome to the Multipacks wiki!
 > This section is currently in progress, or the wiki editor simply feel too bored editing this wiki.
 
 ## Multipacks platforms
+- [Multipacks CLI](./Platfrom_CLI)
 - [Multipacks for Spigot](./Platform_Spigot)
 
 ## Miscellaneous

@@ -22,6 +22,7 @@ Multipacks Wiki super-duper-useful sidebar
 	+ [Custom Item Models](./Post-Processing_Custom-Item-Models)
 
 ## Platforms
+- [CLI (Command-line interface)](./Platform_CLI)
 - [Spigot](./Platform_Spigot)
 
 ## Miscellaneous
