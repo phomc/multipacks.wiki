@@ -3,7 +3,7 @@
     "type": "custom-models",
     "from": "assets/namespace/models",
     "outOfSpace": [
-        {"id": "minecraft:diamond_hoe", "from": 1, "to": 100000000}
+        {"id": "minecraft:diamond_hoe", "start": 1, "end": 100000000}
     ]
 }
 ```
