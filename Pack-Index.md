@@ -67,7 +67,7 @@ You can include other pack relatively using ``file:<path/to/dependency>`` instea
 ```
 
 ## Post processing
-> Main page: [Post Processing](../post/Post Processing.md)
+> Main page: [Post Processing](./Post-Processing)
 
 Multipacks have a power feature: Post processing passes. These passes modify files in your pack into something else, such as splitting sprite atlas into multiple PNGs, or applying multiple PNG overlays on top of an sprite.
 
